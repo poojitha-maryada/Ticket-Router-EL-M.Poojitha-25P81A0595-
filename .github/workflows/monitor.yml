@@ -37,7 +37,7 @@ jobs:
 
       - name: Run Evidently monitoring
         run: |
-          python -m src.monitor
+          TICKETROUTER_API_URL="https://ticketrouter-api-25p81a0595.onrender.com/api/tickets" python -m src.monitor
 
       - name: Add monitoring summary
         if: always()
