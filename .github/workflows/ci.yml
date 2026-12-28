@@ -120,6 +120,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/poojitha-maryada/ticketrouter-el-25p81a0595:latest
+            ghcr.io/poojitha-maryada/ticketrouter-el-25p81a0595:${{ github.sha }}
 
